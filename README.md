@@ -4,7 +4,7 @@ Gosto de pegar um problema do dia a dia, entender o que as pessoas precisam e tr
 
 - 📋 Trabalho como Analista de Requisitos Júnior, com foco em produto (PM/PO)
 - 🔭 Graduado em Sistemas de Informação e cursando Engenharia de Produção
-- 🎓 Pós-graduação (MBA) em AI Engineering, Data Platform & LLMOps
+- 🎓 Cursando pós-graduação (MBA) em AI Engineering, Data Platform & LLMOps
 - 📍 João Pessoa, Paraíba
 - 📷✈️🌳🖥️👨‍💻
 - 😄 ele/dele
