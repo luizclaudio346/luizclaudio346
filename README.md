@@ -1,13 +1,21 @@
 ## Olá! Eu sou o Luiz Claudio 👋
-- 🔭 Estudante de Sistemas de Informação
-- 🌱 Me aprofundando em Python, HTML5 e CSS3.
+
+Gosto de pegar um problema do dia a dia, entender o que as pessoas precisam e transformar isso em um produto que funciona.
+
+- 📋 Trabalho como Analista de Requisitos Júnior, com foco em produto (PM/PO)
+- 🔭 Sistemas de Informação e Engenharia de Produção
+- 🎓 Pós-graduação (MBA) em AI Engineering, Data Platform & LLMOps
+- 📍 João Pessoa, Paraíba
 - 📷✈️🌳🖥️👨‍💻
 - 😄 ele/dele
 
-[![instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](Https://instagram.com/luizclaudio346?igshid=YmMyMTA2M2Y)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luizclaudio346/)
+### 📊 GitHub
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=luizclaudio346&show_icons=true&theme=dark&locale=pt-br)
+[![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=luizclaudio346&layout=compact&langs_count=7&theme=dark&locale=pt-br)](https://github.com/luizclaudio346)
+
+### 📫 Contato
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/luizclaudio346)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luizclaudio346/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lfilho2017@gmail.com)
-
-![luizclaudio346 GitHub stats](https://github-readme-stats.vercel.app/api?username=luizclaudio346&show_icons=true&theme=dark)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=luizclaudio346-P&layout=compact&langs_count=7&theme=dark)](https://github.com/luizclaudio346-P/github-readme-stats)
-
